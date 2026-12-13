@@ -30,6 +30,11 @@ figcaption a{font-size:14px;font-weight:500;color:var(--blue);letter-spacing:0}
 figcaption a:hover{text-decoration:underline}
 img{width:100%;height:auto;display:block}
 .zoom{cursor:zoom-in}
+.resources{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:0 auto 22px}
+.resources .pill{font:inherit;font-size:14px;font-weight:600;padding:9px 16px}
+.resources button:disabled{display:inline-flex;align-items:center;gap:8px;color:#535966;background:#f6f7fa;border-color:#dce0e7;cursor:not-allowed}
+.resources small{font-weight:450;color:#626975}
+@media(max-width:480px){.resources{flex-direction:column;align-items:center}}
 section{background:#f5f6f8;padding:52px 0 68px}
 h2{font-size:clamp(32px,4vw,48px)}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
@@ -52,6 +57,10 @@ article p{color:#555861}
 <div class="hero">
 <h1>Learning to Pack Objects with Human Intuition: Tree-Based Planning for Generalizable Robotic Packing</h1>
 <p class="authors">Anonymous Authors</p>
+<div class="resources">
+<a class="pill primary" href="https://github.com/kwpoon/I2Pack" target="_blank" rel="noopener noreferrer"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 5l-5 5 5 5M14 5l5 5-5 5M12 2L8 18"/></svg>Code</a>
+<button class="pill" type="button" disabled><svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 1h8l4 4v12H2zM9 1v5h5M5 9h6M5 12h6"/></svg>Paper (Extended Version) <small>Coming soon</small></button>
+</div>
 <p class="lead">I2Pack helps robots pack unfamiliar objects by planning several placements ahead. It combines practical rules, such as nesting smaller objects inside bowls, with learned placement predictions and tree search.</p>
 </div>
 <figure id="overview">
