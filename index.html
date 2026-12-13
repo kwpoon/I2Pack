@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I2Pack | Learning to Pack Objects with Human Intuition: Tree-Based Planning for Generalizable Robotic Packing</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-padding-top:92px}
+body{margin:0;color:#191a1e;background:white;font:16px/1.55 system-ui,sans-serif;--blue:#245fc5;--line:#e2e4e9}
+.wrap{width:min(1060px,92%);margin:auto}
+header{position:sticky;top:10px;z-index:1;padding-top:1px}
+nav,a{display:flex;align-items:center;gap:8px}
+nav{margin-top:10px;border:1px solid var(--line);border-radius:21px;padding:10px 12px 10px 20px;background:#fffffff5;box-shadow:0 8px 30px #20283b0b}
+a{text-decoration:none;color:inherit}
+.brand{margin-right:auto;font-size:21px;font-weight:750;letter-spacing:-.04em}
+.pill{border:1px solid #b5bac4;border-radius:40px;padding:7px 16px;font-size:14px;font-weight:500}
+.pill:hover{background:#eef2fa}
+.primary{background:var(--blue);color:white;border-color:var(--blue)}
+.primary:hover{background:#174999}
+.hero{text-align:center;padding:clamp(36px,4vw,56px) 0 32px}
+h1,h2,h3,p{margin:0}
+h1,h2{letter-spacing:-.047em;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(32px,4.65vw,55px);font-weight:750}
+.authors{font-size:19px;margin:20px 0 15px;color:var(--blue);font-weight:550}
+.lead{max-width:780px;margin:auto;color:#555861;font-size:clamp(17px,1.6vw,20px);text-wrap:pretty}
+figure{margin:0 0 52px;border:1px solid var(--line);border-radius:24px;padding:clamp(12px,2vw,24px);box-shadow:0 8px 32px #20283b07}
+figcaption{display:flex;align-items:center;justify-content:space-between;margin:0 0 18px;font-size:20px;font-weight:680;letter-spacing:-.03em}
+figcaption a{font-size:14px;font-weight:500;color:var(--blue);letter-spacing:0}
+figcaption a:hover{text-decoration:underline}
+img{width:100%;height:auto;display:block}
+.zoom{cursor:zoom-in}
+section{background:#f5f6f8;padding:52px 0 68px}
+h2{font-size:clamp(32px,4vw,48px)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+article{padding:24px;background:white;border:1px solid var(--line);border-radius:20px}
+h3{font-size:21px;letter-spacing:-.03em;margin-bottom:10px}
+article p{color:#555861}
+@media(max-width:740px){.steps{grid-template-columns:1fr}nav{padding:9px 10px;gap:6px}.pill{padding:6px 11px;font-size:13px}.brand{font-size:18px;gap:4px}figcaption{font-size:16px}figcaption a{font-size:12px}.authors{font-size:17px}.hero{padding-bottom:24px}figure{margin-bottom:32px}}
+</style>
+</head>
+<body id="top">
+<header class="wrap">
+<nav aria-label="Project navigation">
+<a class="brand" href="#top"><svg width="26" height="28" viewBox="0 0 26 28" fill="none" aria-hidden="true"><path fill="#245fc5" d="M1 8l11 6v13L1 21z"/><path fill="#163b86" d="M14 14l11-6v13l-11 6z"/><path fill="#79adff" d="M2 6.4L13 .5l11 5.9-11 6z"/></svg>I2Pack</a>
+<a class="pill" href="#overview">Overview</a>
+<a class="pill primary" href="#method">Method</a>
+</nav>
+</header>
+<main>
+<div class="wrap">
+<div class="hero">
+<h1>Learning to Pack Objects with Human Intuition: Tree-Based Planning for Generalizable Robotic Packing</h1>
+<p class="authors">Anonymous Authors</p>
+<p class="lead">I2Pack helps robots pack unfamiliar objects by planning several placements ahead. It combines practical rules, such as nesting smaller objects inside bowls, with learned placement predictions and tree search.</p>
+</div>
+<figure id="overview">
+<figcaption>Framework overview<a href="overview.png" target="_blank" rel="noopener">Full size <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a></figcaption>
+<a class="zoom" href="overview.png" target="_blank" rel="noopener"><img src="overview.png" width="2701" height="1203" alt="I2Pack overview. Gen-Check suggests an object order and spatial relations. PPN++ predicts placement scores. The search tree uses both to compare packing plans and select the next placement."></a>
+</figure>
+</div>
+<section id="method"><div class="wrap">
+<h2>How I2Pack works</h2>
+<div class="steps">
+<article><h3>Suggest a packing order</h3><p>Given object categories and dimensions, one language model agent proposes an order and spatial relations. A second agent checks the proposal for consistency.</p></article>
+<article><h3>Score placements</h3><p>PPN++ uses heightmaps to predict where each object fits. Generated shapes and progressively harder training examples help it handle unfamiliar objects.</p></article>
+<article><h3>Plan ahead</h3><p>Spatial preferences guide the placement scores. A tree search compares alternative sequences, and the robot executes the first placement of the most compact plan it finds.</p></article>
+</div></div></section>
+</main>
+</body>
+</html>
