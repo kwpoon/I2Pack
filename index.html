@@ -32,9 +32,7 @@ img{width:100%;height:auto;display:block}
 .zoom{cursor:zoom-in}
 .resources{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:0 auto 22px}
 .resources .pill{font:inherit;font-size:14px;font-weight:600;padding:9px 16px}
-.resources button:disabled{display:inline-flex;align-items:center;gap:8px;color:#535966;background:#f6f7fa;border-color:#dce0e7;cursor:not-allowed}
 .dataset-note{margin:14px auto 0;color:#555861;font-size:15px;text-wrap:balance}
-.resources small{font-weight:450;color:#626975}
 @media(max-width:480px){.resources{flex-direction:column;align-items:center}}
 section{background:#f5f6f8;padding:52px 0 68px}
 h2{font-size:clamp(32px,4vw,48px)}
@@ -61,7 +59,7 @@ article p{color:#555861}
 <div class="resources">
 <a class="pill primary" href="https://github.com/kwpoon/I2Pack" target="_blank" rel="noopener noreferrer"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 5l-5 5 5 5M14 5l5 5-5 5M12 2L8 18"/></svg>Code</a>
 <a class="pill primary" href="https://drive.google.com/file/d/1iTPi-63smbNX3Aqw7QbGNJOHnUY49utO/view?usp=sharing" target="_blank" rel="noopener noreferrer"><svg width="17" height="18" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><ellipse cx="9" cy="4" rx="7" ry="3"/><path d="M2 4v12a7 3 0 0 0 14 0V4M2 10a7 3 0 0 0 14 0"/></svg>Dataset</a>
-<button class="pill" type="button" disabled><svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 1h8l4 4v12H2zM9 1v5h5M5 9h6M5 12h6"/></svg>Paper (Extended Version) <small>Coming soon</small></button>
+<a class="pill primary" href="https://kwpoon.github.io/I2Pack/AAAI27_HI_Pack%20%2841%29.pdf" target="_blank" rel="noopener noreferrer"><svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 1h8l4 4v12H2zM9 1v5h5M5 9h6M5 12h6"/></svg>Paper (Extended Version)</a>
 </div>
 <p class="lead">I2Pack helps robots pack unfamiliar objects by planning several placements ahead. It combines practical rules, such as nesting smaller objects inside bowls, with learned placement predictions and tree search.</p>
 <p class="dataset-note"><strong>Dataset.</strong> I2Pack uses only the category labels from OPA-Pack’s processed annotations and ignores all other annotated object properties.</p>
