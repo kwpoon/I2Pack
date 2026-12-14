@@ -13,3 +13,6 @@ I2Pack helps robots pack unfamiliar objects by planning several placements ahead
 ## Dataset
 
 We use the [processed shapes and annotations](https://drive.google.com/file/d/1iTPi-63smbNX3Aqw7QbGNJOHnUY49utO/view?usp=sharing) from [OPA-Pack](https://github.com/kwpoon/OPA-Pack). Of the provided object annotations, I2Pack uses only category labels. It does not use any other annotated object properties.
+
+## Results
+The released experimental logs in ./results correspond to the camera-ready version of our paper. All compared methods were re-evaluated on shared, newly sampled sequences to support comprehensive statistical reporting and consistent comparisons.
